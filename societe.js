@@ -14,9 +14,9 @@ const EQUIPE_SOCIETE = [
   ['Responsable relation client', 'Suit la satisfaction et les réclamations']
 ];
 const BIENS_SOCIETE = [
-  { img:'images/bien1.jpg', titre:'Appartement 3 pièces', details:'95 m² · 3 chambres · Maârif', prix:'1 450 000 MAD' },
-  { img:'images/bien2.jpg', titre:'Villa avec jardin',    details:'260 m² · 5 chambres · Californie', prix:'4 800 000 MAD' },
-  { img:'images/bien3.jpg', titre:'Studio rénové',        details:'38 m² · 1 chambre · Centre-ville', prix:'620 000 MAD' }
+  { img:'bien1.jpg', titre:'Appartement 3 pièces', details:'95 m² · 3 chambres · Maârif', prix:'1 450 000 MAD' },
+  { img:'bien2.jpg', titre:'Villa avec jardin',    details:'260 m² · 5 chambres · Californie', prix:'4 800 000 MAD' },
+  { img:'bien3.jpg', titre:'Studio rénové',        details:'38 m² · 1 chambre · Centre-ville', prix:'620 000 MAD' }
 ];
 
 // Image avec case grise de secours si le fichier n'existe pas
@@ -33,7 +33,7 @@ const sectionSociete = document.createElement('div');
 sectionSociete.innerHTML =
   '<h2>Présentation de l\'agence</h2>' +
   '<div style="display:flex;flex-wrap:wrap;gap:18px;align-items:center">' +
-    '<div style="width:120px;flex:none">' + imageSociete('images/logo.png', '120px', '120px') + '</div>' +
+    '<div style="width:120px;flex:none">' + imageSociete('logo.png', '120px', '120px') + '</div>' +
     '<div style="flex:1;min-width:260px">' +
       '<h3 id="soc-nom" style="margin:0 0 6px"></h3>' +
       '<p style="margin:0 0 6px;max-width:700px">' + INFOS_SOCIETE.mission + '</p>' +
