@@ -14,9 +14,9 @@ const EQUIPE_SOCIETE = [
   ['Responsable relation client', 'Suit la satisfaction et les réclamations']
 ];
 const BIENS_SOCIETE = [
-  { img:'bien1.jpg', titre:'Appartement 3 pièces', details:'95 m² · 3 chambres · Maârif', prix:'1 450 000 MAD' },
-  { img:'bien2.jpg', titre:'Villa avec jardin',    details:'260 m² · 5 chambres · Californie', prix:'4 800 000 MAD' },
-  { img:'bien3.jpg', titre:'Studio rénové',        details:'38 m² · 1 chambre · Centre-ville', prix:'620 000 MAD' }
+  { img:'images/bien1.jpg', titre:'Appartement 3 pièces', details:'95 m² · 3 chambres · Maârif', prix:'1 450 000 MAD' },
+  { img:'images/bien2.jpg', titre:'Villa avec jardin',    details:'260 m² · 5 chambres · Californie', prix:'4 800 000 MAD' },
+  { img:'images/bien3.jpg', titre:'Studio rénové',        details:'38 m² · 1 chambre · Centre-ville', prix:'620 000 MAD' }
 ];
 
 // Image avec case grise de secours si le fichier n'existe pas
